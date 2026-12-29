@@ -1,0 +1,5 @@
+# Evidence-Driven AI Agent for B2B Market Research
+
+An autonomous research system that discovers business opportunities in the Atlassian Marketplace, analyzes customer pain points and competitor offerings, and produces evidence-backed opportunity assessments.
+
+Built with a custom agent loop, tool orchestration, evaluation pipelines, cost controls, and observable execution.
