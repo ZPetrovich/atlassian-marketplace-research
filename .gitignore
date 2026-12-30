@@ -42,3 +42,9 @@ build/
 
 claude-platform-101/
 status-report-skill/
+
+### Local config and data ###
+.env
+/data/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
