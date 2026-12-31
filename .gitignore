@@ -48,3 +48,5 @@ status-report-skill/
 /data/
 .gradle/
 !gradle/wrapper/gradle-wrapper.jar
+
+.envrc
